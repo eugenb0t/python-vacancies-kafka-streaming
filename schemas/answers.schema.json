@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AnswerMessage",
+  "type": "object",
+  "required": ["vacancy_id", "grade", "work_format", "model", "answered_at"],
+  "properties": {
+    "vacancy_id": {"type": "integer"},
+    "grade": {"enum": ["junior", "middle", "senior", "lead", "unknown"]},
+    "work_format": {"enum": ["офис", "гибрид", "удалённо", "не указано"]},
+    "model": {"type": "string"},
+    "answered_at": {"type": "string", "format": "date-time"}
+  },
+  "additionalProperties": false
+}

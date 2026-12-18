@@ -1,0 +1,17 @@
+{
+  "source_table": "lab.silver_vacancies",
+  "variant": "Python",
+  "variant_filter": "name contains 'python' (case-insensitive) OR exact key_skills token after splitting on ';'",
+  "source_snapshot_id": 6116131021823101268,
+  "source_rows_scanned": 16701,
+  "python_segment_rows": 16701,
+  "selection_order": [
+    "published_date DESC",
+    "CAST(vacancy_id AS BIGINT) DESC"
+  ],
+  "deduplication": "exact description; retain first row after sorting",
+  "selected_rows": 150,
+  "first_published_date": "2024-09-14",
+  "last_published_date": "2024-09-14",
+  "batch_sha256": "ac628594fb77e5bdcff19021fc7ebd014a9b73a111907abc7a6326a4cee8d8de"
+}

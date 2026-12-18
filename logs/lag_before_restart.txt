@@ -1,0 +1,9 @@
+
+GROUP                     TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                             HOST            CLIENT-ID
+python-grade-inference-v1 vacancies       0          89              150             61              kafka-python-2.3.3-055def9d-4947-43d6-986b-185835b046ed /172.21.0.1     kafka-python-2.3.3
+
+GROUP                     TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                             HOST            CLIENT-ID
+python-grade-inference-v1 vacancies       0          97              150             53              kafka-python-2.3.3-055def9d-4947-43d6-986b-185835b046ed /172.21.0.1     kafka-python-2.3.3
+
+GROUP                     TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                             HOST            CLIENT-ID
+python-grade-inference-v1 vacancies       0          97              150             53              kafka-python-2.3.3-055def9d-4947-43d6-986b-185835b046ed /172.21.0.1     kafka-python-2.3.3

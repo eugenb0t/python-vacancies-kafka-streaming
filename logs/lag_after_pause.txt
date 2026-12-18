@@ -1,0 +1,3 @@
+
+GROUP                     TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+python-grade-inference-v1 vacancies       0          97              150             53              -               -               -

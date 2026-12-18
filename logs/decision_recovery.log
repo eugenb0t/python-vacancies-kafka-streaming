@@ -1,0 +1,4 @@
+{"event": "service_started", "group": "python-grade-inference-v1", "partition": 0, "committed_offset": 97}
+{"event": "artificial_delay", "seconds_per_vacancy": 1.2}
+{"event": "answered", "process_index": 1, "vacancy_id": 106561178, "source_offset": 97, "grade": "unknown", "work_format": "\u0433\u0438\u0431\u0440\u0438\u0434", "processing_seconds": 1.213, "answered_at": "2026-12-18T21:40:43Z"}
+{"event": "service_message_limit", "processed_this_process": 1}

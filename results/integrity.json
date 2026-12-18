@@ -1,0 +1,18 @@
+{
+  "table": "lab.answers_streaming",
+  "row_count": 150,
+  "unique_vacancy_ids": 150,
+  "duplicate_vacancy_ids": [],
+  "missing_vacancy_ids": [],
+  "extra_vacancy_ids": [],
+  "all_expected_ids_present": true,
+  "column_names": [
+    "vacancy_id",
+    "grade",
+    "work_format",
+    "model",
+    "answered_at"
+  ],
+  "current_snapshot_id": 6441732350433174029,
+  "csv_sha256": "59656957cde0b2123e66bd8795a71b258c17f5108f92bad035bf8464f6ee7599"
+}

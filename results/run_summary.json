@@ -1,0 +1,65 @@
+{
+  "run_date_local": "2026-12-19",
+  "variant": "Python",
+  "kafka": "Apache Kafka 4.4.0 single broker KRaft in Docker",
+  "topics": {
+    "vacancies": {
+      "partitions": 1,
+      "replication_factor": 1,
+      "retention_days": 7
+    },
+    "answers": {
+      "partitions": 1,
+      "replication_factor": 1,
+      "retention_days": 7
+    }
+  },
+  "producer": {
+    "sent": 150,
+    "elapsed_seconds": 0.913,
+    "offsets": "0..149"
+  },
+  "decision_service": {
+    "model": "python-regex-heuristic-v1",
+    "group": "python-grade-inference-v1",
+    "artificial_delay_seconds": 1.2,
+    "answered_events_in_logs": 150,
+    "average_processing_seconds": 1.2085,
+    "active_rate_vacancies_per_minute": 49.65
+  },
+  "restart_test": {
+    "forced_stop_after_source_offset": 96,
+    "committed_offset_at_stop": 97,
+    "pause_seconds": 132,
+    "lag_during_pause": 53,
+    "initial_restart_committed_offset": 97,
+    "startup_issue": "first poll returned offset 97 during partition assignment and the initialization loop discarded it; audit found the missing response",
+    "fix": "preserve bootstrap poll records and process them before subsequent polls",
+    "recovery_source_offset": 97,
+    "final_source_group_offset": 150
+  },
+  "consumer_lag": {
+    "initial_current_offset": 5,
+    "initial_log_end": 150,
+    "initial_lag": 145,
+    "before_stop_current_offset": 89,
+    "before_stop_lag": 61,
+    "after_stop_current_offset": 97,
+    "after_stop_lag": 53,
+    "after_pause_current_offset": 97,
+    "after_pause_lag": 53,
+    "final_source_group_offset": 150,
+    "final_source_log_end": 150,
+    "final_source_lag": 0
+  },
+  "iceberg": {
+    "table": "lab.answers_streaming",
+    "row_count": 150,
+    "unique_vacancy_ids": 150,
+    "duplicate_ids": 0,
+    "missing_ids": 0,
+    "extra_ids": 0,
+    "snapshot_id": 6441732350433174029
+  },
+  "export": "data/answers.csv"
+}
