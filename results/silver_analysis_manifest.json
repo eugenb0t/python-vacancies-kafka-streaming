@@ -1,0 +1,20 @@
+{
+  "source_table": "lab.silver_vacancies",
+  "source_snapshot_id": 6116131021823101268,
+  "rows": 16701,
+  "columns": [
+    "vacancy_id",
+    "name",
+    "description",
+    "published_date",
+    "area",
+    "salary_from",
+    "salary_to",
+    "currency",
+    "salary_net_rub"
+  ],
+  "export_path": "data/silver_python.csv.gz",
+  "uncompressed_csv_sha256": "6444b27b1f822831b0861e62fa007eafafeeef03bae24e7a3d890b18cbbae3c0",
+  "compressed_bytes": 15138886,
+  "note": "Full Python-segment Silver snapshot from HW6; prepared for reproducible notebook analysis."
+}

@@ -1,0 +1,47 @@
+{
+  "variant": "Python",
+  "source_silver": {
+    "table": "lab.silver_vacancies",
+    "snapshot_id": 6116131021823101268,
+    "rows": 16701
+  },
+  "answers": {
+    "rows": 150,
+    "matched_to_silver": 150,
+    "grade_counts": {
+      "unknown": 63,
+      "lead": 46,
+      "middle": 21,
+      "senior": 13,
+      "junior": 7
+    },
+    "work_format_counts": {
+      "удалённо": 76,
+      "гибрид": 27,
+      "офис": 26,
+      "не указано": 21
+    }
+  },
+  "hypothesis_senior_vs_junior_remote": {
+    "senior_n": 13,
+    "senior_remote": 6,
+    "senior_remote_pct": 46.2,
+    "junior_n": 7,
+    "junior_remote": 1,
+    "junior_remote_pct": 14.3,
+    "difference_percentage_points": 31.900000000000002
+  },
+  "memoization": {
+    "publications": 16701,
+    "unique_exact_descriptions": 12474,
+    "unique_lower_name_description_inputs": 12822,
+    "full_segment_calls_saved": 3879,
+    "full_segment_savings_pct": 23.2262,
+    "existing_hw7_cache_keys_present": 150,
+    "silver_rows_covered_by_existing_cache": 221,
+    "remaining_publications": 16551,
+    "additional_calls_needed_after_hw7": 12672,
+    "additional_calls_saved_after_hw7": 3879,
+    "additional_savings_pct_after_hw7": 23.4367
+  }
+}

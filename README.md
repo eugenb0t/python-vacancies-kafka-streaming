@@ -56,3 +56,17 @@ PY
 ## Примечание о надёжности
 
 Сервис подтверждает offset исходного сообщения только после подтверждения публикации ответа Kafka. Приёмник подтверждает offset после Iceberg append и пропускает уже сохранённые `vacancy_id`, что делает повторную доставку идемпотентной для таблицы. Для каждого вакансийного сообщения добавлена задержка 1,2 секунды, чтобы лаг был наблюдаемым.
+
+## Анализ ответов и повторных публикаций
+
+Ноутбук `interactive_big_data_analysis.ipynb` закрывает интерактивное ДЗ: три разбора кейсов, сравнение доли удалённых ответов для senior/junior и оценка экономии вызовов на всём Silver сегменте. В ноутбуке сохранены результаты исполнения.
+
+Для независимого запуска анализа установите зависимости и откройте notebook в Jupyter или совместимой среде:
+
+```bash
+pip install -r requirements-interactive.txt
+python -m ipykernel install --user --name python3 --display-name "Python 3"
+jupyter notebook interactive_big_data_analysis.ipynb
+```
+
+Полный экспорт Silver из HW6 находится в `data/silver_python.csv.gz`; его происхождение и snapshot ID указаны в `results/silver_analysis_manifest.json`. Ответы HW7 — `data/answers.csv`. После запуска ноутбук обновляет `results/interactive_analysis_summary.json`.
